@@ -1,0 +1,109 @@
+:root{
+    --bg-main: #0f1115;
+    --bg-container: #1a1d24;
+    --border-soft: #2a2e38; 
+    --text-primary: #ffffff;
+    --text-secondary: #c7c9d1;
+    --option-bg: #222633;
+    --option-hover: #2c3142;
+    --option-selected: #4a78ff;
+    --btn-primary: #355cff;
+    --btn-hover: #4bcdff;
+    --result-bg: #f5c542;
+    --result-text:#1a1a1a;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'lato';
+}
+body{
+    background-color: var(--bg-main);
+    display: flex;
+    justify-content: center;
+}
+.hidden{
+    display: none;
+}
+.container{
+    width: 450px;
+    background-color: var(--bg-container);
+    border-radius: 25px;
+    box-shadow: rgba(0, 0, 0, 0.25);
+    padding: 12px 14px;
+    margin-top: 175px;
+}
+h2{
+    color: var(--text-primary);
+    margin-top: 5%;
+    width: 100%;
+    text-align: center;
+}
+h3{
+    color: var(--text-primary);
+    text-align: center;
+    margin: 35px 15px;
+    padding: 10px;
+}
+.show-result h3{
+    background-color: var(--result-bg);
+    color: var(--result-text);
+    border-radius: 12px;
+}
+#result-text{
+    margin-top: 20px;
+    font-size: 18px;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.show-result h3{
+    background: linear-gradient(135deg,#f5c542,#ffd86b);
+    color: #1a1a1a;
+    padding: 12px;
+}
+
+button{
+    margin-left: 160px;
+    margin-top: 45px;
+    margin-bottom: 25px;
+    padding: 15px;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--btn-primary);
+    color: var(--text-primary);
+}
+button:hover{
+    background-color: var(--btn-hover);
+    cursor: pointer;
+}
+#next-quest{
+     margin-left: 160px;
+    margin-top: 45px;
+    margin-bottom: 25px;
+    padding: 15px 45px;
+    border-radius: 20px;
+    border: none;
+    background-color: var(--btn-primary);
+    color: var(--text-primary);
+}
+#next-quest:hover{
+    background-color: var(--btn-hover);
+    cursor: pointer;
+}
+ul li{
+    list-style: none;
+    background-color: var(--option-bg);
+    color: var(--text-secondary);
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 2px solid var(--border-soft);   
+}
+ul li:hover{
+    background-color: var(--option-hover);
+}
+ul li.selected{
+    background-color: var(--option-selected);
+}

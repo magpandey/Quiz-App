@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Quizz App</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="start-container ">
+        <h2>Start The Quizz</h2>
+        <button id="start-quiz">Get-Started</button>
+      </div>
+      <div class="question-container hidden">
+        <h3 id="question-text"></h3>
+      </div>
+      <div class="option-container hidden">
+        <ul id="option-list">
+            <!-- <li>option 1</li>
+            <li>option 2</li>
+            <li>option 3</li>
+            <li>option 4</li> -->
+        </ul>
+        <button id="next-quest" class="hidden">Next</button>
+        <button id="submit-quiz" class="hidden">Submit-Quiz</button>
+      </div>
+      <div class="show-result hidden">
+        <h3>Your Score</h3>
+        <p id="result-text"></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
